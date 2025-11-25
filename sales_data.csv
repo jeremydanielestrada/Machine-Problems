@@ -1,0 +1,21 @@
+﻿Date,Product,Category,Region,Sales,Quantity,Profit,Customer_Age
+1/5/2025,Laptop,Electronics,North,1200,2,300,29
+1/6/2025,Headphones,Electronics,South,200,5,75,22
+1/6/2025,Printer,Office Supplies,East,350,1,50,45
+1/7/2025,Desk,Office Supplies,West,450,1,100,38
+1/8/2025,Mouse,Electronics,North,50,10,20,34
+1/8/2025,Chair,Furniture,East,150,2,40,41
+1/9/2025,Monitor,Electronics,South,400,3,120,26
+1/9/2025,Notebook,Office Supplies,West,25,15,10,20
+1/10/2025,Tablet,Electronics,North,700,4,180,33
+1/10/2025,Sofa,Furniture,South,900,1,250,47
+1/11/2025,Phone,Electronics,East,850,3,210,31
+1/12/2025,Lamp,Furniture,West,100,2,30,39
+1/13/2025,Keyboard,Electronics,North,80,8,25,23
+1/13/2025,Pen,Office Supplies,South,10,20,3,19
+1/14/2025,Bookshelf,Furniture,East,300,1,80,44
+1/15/2025,Scanner,Office Supplies,West,250,1,40,35
+1/16/2025,Router,Electronics,North,180,2,60,28
+1/17/2025,Paper,Office Supplies,South,15,30,5,21
+1/18/2025,Desk Lamp,Furniture,East,120,2,35,40
+1/19/2025,Camera,Electronics,West,600,2,150,30
